@@ -13,16 +13,16 @@ classes:
   Container:
     tree_root: true
     slots:
-    - article_title # previously article_title
-    - article_summary # previously article_summary
-    - article_id # previously article_id
-    - tags # previously tags
-    - author # previously author
-    - parts # previously parts
-    - steps # previously steps
-    - warnings # previously warnings
-    - related_articles # previously related_articles
-    - troubleshooting # previously troubleshooting
+    - article_title 
+    - article_summary 
+    - article_id #
+    - tags 
+    - author 
+    - parts 
+    - steps #
+    - warnings 
+    - related_articles 
+    - troubleshooting 
 
 slots:
   article_title:
