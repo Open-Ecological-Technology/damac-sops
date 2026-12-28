@@ -1,10 +1,10 @@
-article_title: x # previously article_title
-article_summary: x # previously article_summary
-article_id: x # previously article_id
-tags: x # previously tags
-author: x # previously author
-parts: x # previously parts
-steps: x # previously steps
-warnings: x # previously warnings
-related_articles: x # previously related_articles
-troubleshooting: x # previously troubleshooting
+article_title: x 
+article_summary: x 
+article_id: x 
+tags: x 
+author: x 
+parts: x 
+steps: x 
+warnings: 
+related_articles: x 
+troubleshooting: x 
