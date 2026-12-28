@@ -1,0 +1,21 @@
+article_title: Cleaning Kitchen
+article_id: 001
+author: goldfishlaser
+article_summary: Steps to preparing kitchen for cooking
+tags: food_safety, home_economics
+parts:
+- Baking Soda or Dish Soap
+- Sponge
+- Water
+
+steps:
+- Heat water to 110 degrees for dish or counter washing
+- Apply baking soda to counters or dish soap to dishes
+
+warnings:
+- severity: Caution # Note / Caution / Important
+  warning_text: Do not mix incompatible chemicals
+troubleshooting:
+- symptom: clutter
+  resolution: clean appliances and materials after each use
+  related_articles: Cleaning Bathroom
