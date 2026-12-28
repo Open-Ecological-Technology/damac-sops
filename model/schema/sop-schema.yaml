@@ -1,0 +1,62 @@
+id: https://w3id.org/linkml/examples/personinfo
+name: sop-model-schema
+title: SOP Model Schema
+description: |-
+  Schema for a sop
+prefixes:                                 
+  linkml: https://w3id.org/linkml/
+imports:
+  - linkml:types
+default_range: string
+
+classes:
+  Container:
+    tree_root: true
+    slots:
+    - article_title # previously article_title
+    - article_summary # previously article_summary
+    - article_id # previously article_id
+    - tags # previously tags
+    - author # previously author
+    - parts # previously skills_summary
+    - steps # previously steps
+    - warnings # previously warnings
+    - related_articles # previously related_articles
+    - troubleshooting # previously troubleshooting
+
+slots:
+  article_title:
+    description: >-
+      Title of the SOP
+  article_summary:
+    description: >-
+      Summary of the SOP
+  article_id:
+    description: >-
+      unique ID of the SOP
+  tags:
+    description: >-
+      tags describing the SOP           
+  author:
+    description: >-
+      Name of the person creating SOP 
+  steps:
+    description: >-
+      List of steps 
+    multivalued: true 
+    inlined_as_list: true  
+  warnings:
+    description: >-
+      List of warnings
+    multivalued: true  
+    inlined_as_list: true
+  related_articles:
+    description: >-
+      List of related SOPs
+    multivalued: true
+    inlined_as_list: true 
+  troubleshooting:
+    description: >-
+      List of troubleshooting steps
+    multivalued: true
+    inlined_as_list: true 
