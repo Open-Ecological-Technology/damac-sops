@@ -1,0 +1,30 @@
+ifndef::backend-pdf[]
+image:https://mirrors.creativecommons.org/presskit/icons/cc.svg[{{license}}] image:https://img.shields.io/badge/View%20on-GitHub-orange[View on GitHub, link={{repository}}] 
+endif::[]
+
+== {{ article_title }}
+
+[%hardbreaks]
+{{ article_id }}
+{{ author }}
+
+{{ summary }}
+
+{% if (parts | length) > 0 %}
+.Parts
+--
+{% for tool in parts %}
+- {{ tool }}
+{% endfor %}
+--
+{% endif %}
+
+{% if (troubleshooting | length) > 0 %}
+=== Troubleshooting
+
+{% for warning in warnings %}
+
+==== {{ warning }} 
+
+{% endfor %}
+{% endif %}
