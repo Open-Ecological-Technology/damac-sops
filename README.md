@@ -1,3 +1,3 @@
-# damac-resumes
+# damac-sops
 
-Collection of personal resumes using DAMAC appraoch
+Collection of SOPs using DAMAC appraoch
